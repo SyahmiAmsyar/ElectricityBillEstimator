@@ -1,0 +1,23 @@
+<resources>
+
+    <!-- Base Button -->
+    <style name="Widget.App.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_margin">8dp</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Green Button for Calculate -->
+    <style name="Widget.App.Button.Calculate" parent="Widget.App.Button">
+        <item name="android:backgroundTint">@color/green_500</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+
+    <!-- Red Button for Clear -->
+    <style name="Widget.App.Button.Clear" parent="Widget.App.Button">
+        <item name="android:backgroundTint">@color/red_500</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+
+</resources>
